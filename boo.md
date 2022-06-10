@@ -1,1 +1,0 @@
-BaOsO3 model
